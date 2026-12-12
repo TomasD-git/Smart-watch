@@ -4,7 +4,8 @@
 Inspiried by watchy project  
 
 
-
+### Description  
+Has magnetometer so it can be used as compass, also has an IMU which can track steps and much more, E-Ink display, Battery charger with an ic which knows the percentage the battery is at, NRF as the MCU with bluetooth and native usb-c, clock which keeps track of time for a long time, storage and mic.  
 
 
 <img width="586" height="442" alt="image" src="https://github.com/user-attachments/assets/86d1218a-6635-4754-8714-b2673c799611" />
