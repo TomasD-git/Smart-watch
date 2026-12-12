@@ -1,5 +1,12 @@
 # Smart-watch
 
+**A Smart watch with many sensors and features**
+Inspiried by watchy project
+
+
+
+
+
 <img width="586" height="442" alt="image" src="https://github.com/user-attachments/assets/86d1218a-6635-4754-8714-b2673c799611" />
 
 
@@ -11,3 +18,17 @@
 <img width="1076" height="718" alt="image" src="https://github.com/user-attachments/assets/d413ba5f-ab28-4591-b744-258f1f3992f0" />
 
 
+<details>
+  <summary>BOM</summary>
+
+|Name           |Purpose                  |Quantity           |Total Cost (USD)|Link                                                 |
+|---------------|-------------------------|-------------------|----------------|-----------------------------------------------------|
+|PCB + Stencil  |connects everything      |5                  |47.77           |https://jlcpcb.com                                   |
+|M2 Screws      |Holds the case           |4                  |self sourced    |any                                                  |
+|LCSC Parts     |all components on the PCB|Least Amount needed|51.28           |https://www.lcsc.com                                 |
+|E-Paper Display|Shows stuff              |1                  |8.08            |https://www.aliexpress.com/item/1005004027620986.html|
+|Battery        |Keeps watch alive        |1                  |4.59            |https://www.aliexpress.com/item/1005008844519039.html|
+|               |                         |                   |                |                                                     |
+|               |                         |Total              |111.72          |                                                     |
+
+</details>
