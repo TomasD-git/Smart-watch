@@ -1,7 +1,7 @@
 # Smart-watch
 
-**A Smart watch with many sensors and features**
-Inspiried by watchy project
+**A Smart watch with many sensors and features**  
+Inspiried by watchy project  
 
 
 
